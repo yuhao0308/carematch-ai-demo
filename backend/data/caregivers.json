@@ -1,0 +1,1945 @@
+[
+  {
+    "id": "cg_001",
+    "name": "Sarah Jenkins",
+    "base_neighborhood": "Upper East Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "PCA_CERTIFIED",
+      "CPR"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "tuesday": [
+        "MORNING"
+      ],
+      "wednesday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "MORNING"
+      ],
+      "friday": [
+        "MORNING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.8,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_002",
+    "name": "Rachel Levy",
+    "base_neighborhood": "Upper West Side",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "HHA_CERTIFIED",
+      "DEMENTIA_SPECIALIST",
+      "CPR"
+    ],
+    "languages": [
+      "English",
+      "Yiddish",
+      "Russian"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "tuesday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "wednesday": [
+        "MORNING"
+      ],
+      "thursday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "friday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_003",
+    "name": "John Davies",
+    "base_neighborhood": "Chelsea",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "tuesday": [
+        "MORNING"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "thursday": [
+        "MORNING"
+      ],
+      "friday": [
+        "MORNING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.2,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_004",
+    "name": "Elena Rodriguez",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "HHA_CERTIFIED",
+      "CPR"
+    ],
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "tuesday": [
+        "MORNING",
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "wednesday": [
+        "MORNING"
+      ],
+      "thursday": [
+        "AFTERNOON"
+      ],
+      "friday": [
+        "MORNING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.7,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_005",
+    "name": "Carmen Delgado",
+    "base_neighborhood": "Washington Heights",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HHA_CERTIFIED",
+      "CPR",
+      "ALZHEIMERS_CARE"
+    ],
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "tuesday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "wednesday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "MORNING"
+      ],
+      "friday": [
+        "MORNING",
+        "AFTERNOON",
+        "EVENING"
+      ]
+    },
+    "rating": 5.0,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_006",
+    "name": "Wei Lin",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "PCA_CERTIFIED",
+      "CPR"
+    ],
+    "languages": [
+      "Mandarin",
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "tuesday": [
+        "MORNING"
+      ],
+      "wednesday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "friday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.6,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_007",
+    "name": "Holly Wood",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "CAR",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING"
+      ],
+      "tuesday": [
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "friday": [
+        "MORNING",
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "EVENING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 3.5,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_008",
+    "name": "Derek Zuniga",
+    "base_neighborhood": "Washington Heights",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "MORNING",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "EVENING"
+      ],
+      "sunday": [
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.8,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_009",
+    "name": "Lisa Jackson",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "CPR"
+    ],
+    "languages": [
+      "English",
+      "Yiddish"
+    ],
+    "availability": {
+      "tuesday": [
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "EVENING",
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "friday": [
+        "MORNING"
+      ],
+      "saturday": [
+        "AFTERNOON",
+        "EVENING",
+        "MORNING"
+      ],
+      "sunday": [
+        "MORNING",
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.9,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_010",
+    "name": "Carla Gray",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "wednesday": [
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "friday": [
+        "MORNING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 3.7,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_011",
+    "name": "Margaret Hawkins DDS",
+    "base_neighborhood": "Chelsea",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "ALZHEIMERS_CARE",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Yiddish"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "tuesday": [
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "friday": [
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "OVERNIGHT",
+        "MORNING",
+        "EVENING"
+      ]
+    },
+    "rating": 3.9,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_012",
+    "name": "Patty Perez",
+    "base_neighborhood": "Upper West Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HOYER_LIFT_TRAINED"
+    ],
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING"
+      ],
+      "tuesday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "thursday": [
+        "MORNING",
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "friday": [
+        "EVENING",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "saturday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "sunday": [
+        "EVENING",
+        "AFTERNOON",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 4.9,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_013",
+    "name": "Ethan Adams",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "CPR"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "tuesday": [
+        "OVERNIGHT"
+      ],
+      "friday": [
+        "MORNING",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "EVENING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 3.7,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_014",
+    "name": "Tommy Walter",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "CAR",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "ALZHEIMERS_CARE",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING"
+      ],
+      "tuesday": [
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "EVENING"
+      ],
+      "thursday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "friday": [
+        "AFTERNOON"
+      ],
+      "saturday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "sunday": [
+        "EVENING",
+        "MORNING"
+      ]
+    },
+    "rating": 4.8,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_015",
+    "name": "Matthew Foster",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "friday": [
+        "EVENING",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "saturday": [
+        "MORNING",
+        "AFTERNOON",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 3.8,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_016",
+    "name": "Judy Baker",
+    "base_neighborhood": "Washington Heights",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "CPR",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "availability": {
+      "tuesday": [
+        "OVERNIGHT",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "saturday": [
+        "OVERNIGHT"
+      ],
+      "sunday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 5.0,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_017",
+    "name": "Justin Baker",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "EVENING",
+        "MORNING"
+      ],
+      "tuesday": [
+        "EVENING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "wednesday": [
+        "EVENING"
+      ],
+      "thursday": [
+        "OVERNIGHT",
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "friday": [
+        "AFTERNOON",
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "sunday": [
+        "MORNING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 3.9,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_018",
+    "name": "Stephanie Ross",
+    "base_neighborhood": "Washington Heights",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "ALZHEIMERS_CARE",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "tuesday": [
+        "EVENING",
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "AFTERNOON"
+      ],
+      "saturday": [
+        "OVERNIGHT"
+      ],
+      "sunday": [
+        "AFTERNOON",
+        "EVENING",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 4.2,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_019",
+    "name": "Zachary Hicks",
+    "base_neighborhood": "Upper East Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "wednesday": [
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "EVENING",
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "OVERNIGHT"
+      ],
+      "sunday": [
+        "EVENING"
+      ]
+    },
+    "rating": 4.6,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_020",
+    "name": "Anthony Rodriguez",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "CAR",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "tuesday": [
+        "AFTERNOON",
+        "EVENING",
+        "MORNING"
+      ],
+      "wednesday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "AFTERNOON"
+      ],
+      "saturday": [
+        "MORNING",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "EVENING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.8,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_021",
+    "name": "Rebecca Henderson",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "ALZHEIMERS_CARE"
+    ],
+    "languages": [
+      "English",
+      "Yiddish"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "thursday": [
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "friday": [
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "EVENING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 3.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_022",
+    "name": "James Ferrell",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "ALZHEIMERS_CARE"
+    ],
+    "languages": [
+      "English",
+      "Polish",
+      "Russian"
+    ],
+    "availability": {
+      "tuesday": [
+        "AFTERNOON"
+      ],
+      "wednesday": [
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "MORNING",
+        "EVENING"
+      ],
+      "saturday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "sunday": [
+        "MORNING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 3.7,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_023",
+    "name": "Tricia Valencia",
+    "base_neighborhood": "Upper West Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "ALZHEIMERS_CARE",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "availability": {
+      "wednesday": [
+        "MORNING"
+      ],
+      "thursday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "friday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 3.7,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_024",
+    "name": "Nathan Maldonado",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "ALZHEIMERS_CARE",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "tuesday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "OVERNIGHT",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "thursday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "friday": [
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 3.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_025",
+    "name": "Debra Davidson",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "CAR",
+    "certifications": [
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Italian"
+    ],
+    "availability": {
+      "monday": [
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "tuesday": [
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "friday": [
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "saturday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.0,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_026",
+    "name": "Jeffrey Chavez",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "EVENING",
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "tuesday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "friday": [
+        "AFTERNOON",
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "EVENING"
+      ],
+      "sunday": [
+        "EVENING",
+        "MORNING"
+      ]
+    },
+    "rating": 4.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_027",
+    "name": "Sherri Baker",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "thursday": [
+        "MORNING"
+      ],
+      "friday": [
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "saturday": [
+        "EVENING",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 4.0,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_028",
+    "name": "Cassandra Gaines",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "tuesday": [
+        "MORNING",
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "wednesday": [
+        "OVERNIGHT",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "thursday": [
+        "EVENING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "friday": [
+        "EVENING"
+      ],
+      "sunday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "MORNING"
+      ]
+    },
+    "rating": 4.3,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_029",
+    "name": "Elizabeth Fowler",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "availability": {
+      "wednesday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "friday": [
+        "OVERNIGHT"
+      ],
+      "sunday": [
+        "MORNING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 3.8,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_030",
+    "name": "Brittany Farmer",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Italian"
+    ],
+    "availability": {
+      "tuesday": [
+        "OVERNIGHT",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "thursday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "friday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "EVENING"
+      ],
+      "sunday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_031",
+    "name": "Paula Moreno",
+    "base_neighborhood": "Washington Heights",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "CPR",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "tuesday": [
+        "OVERNIGHT",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "wednesday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "thursday": [
+        "AFTERNOON"
+      ],
+      "friday": [
+        "EVENING"
+      ],
+      "saturday": [
+        "OVERNIGHT",
+        "MORNING",
+        "EVENING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.4,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_032",
+    "name": "Fred Smith",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "ALZHEIMERS_CARE",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "EVENING",
+        "OVERNIGHT",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "tuesday": [
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "wednesday": [
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "AFTERNOON",
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "sunday": [
+        "EVENING",
+        "MORNING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.6,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_033",
+    "name": "Sherry Decker",
+    "base_neighborhood": "Chelsea",
+    "transit_mode": "CAR",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "ALZHEIMERS_CARE",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "wednesday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "OVERNIGHT",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "friday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "saturday": [
+        "EVENING",
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "MORNING",
+        "EVENING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 3.7,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_034",
+    "name": "Anthony Humphrey",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "availability": {
+      "thursday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "friday": [
+        "AFTERNOON"
+      ],
+      "saturday": [
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "sunday": [
+        "MORNING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.2,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_035",
+    "name": "Angelica Tucker",
+    "base_neighborhood": "Chelsea",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "tuesday": [
+        "OVERNIGHT",
+        "EVENING",
+        "MORNING"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "friday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 5.0,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_036",
+    "name": "Philip Cannon",
+    "base_neighborhood": "Upper East Side",
+    "transit_mode": "CAR",
+    "certifications": [
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "tuesday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "EVENING",
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "thursday": [
+        "MORNING",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 3.8,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_037",
+    "name": "John Pierce",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "tuesday": [
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "MORNING",
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "friday": [
+        "EVENING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.8,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_038",
+    "name": "Shane Henderson",
+    "base_neighborhood": "Washington Heights",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "tuesday": [
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "thursday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "friday": [
+        "MORNING",
+        "EVENING"
+      ],
+      "sunday": [
+        "AFTERNOON",
+        "EVENING",
+        "MORNING"
+      ]
+    },
+    "rating": 4.5,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_039",
+    "name": "Joshua Blair",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "CAR",
+    "certifications": [
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "tuesday": [
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "thursday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "friday": [
+        "MORNING",
+        "EVENING"
+      ],
+      "saturday": [
+        "OVERNIGHT",
+        "MORNING"
+      ]
+    },
+    "rating": 3.6,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_040",
+    "name": "Eric Carney",
+    "base_neighborhood": "Upper West Side",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "CPR",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "tuesday": [
+        "AFTERNOON"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "EVENING",
+        "MORNING"
+      ],
+      "friday": [
+        "MORNING"
+      ],
+      "saturday": [
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.5,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_041",
+    "name": "Jessica Holmes",
+    "base_neighborhood": "Greenwich Village",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Russian",
+      "Polish"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "tuesday": [
+        "MORNING",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "wednesday": [
+        "MORNING"
+      ],
+      "saturday": [
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 4.2,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_042",
+    "name": "Danny Morgan",
+    "base_neighborhood": "Chelsea",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "CPR",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "availability": {
+      "monday": [
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "friday": [
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "EVENING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_043",
+    "name": "Crystal Robinson",
+    "base_neighborhood": "Washington Heights",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "CPR",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "availability": {
+      "monday": [
+        "EVENING",
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "tuesday": [
+        "OVERNIGHT",
+        "EVENING",
+        "MORNING"
+      ],
+      "thursday": [
+        "MORNING",
+        "EVENING"
+      ],
+      "friday": [
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "EVENING"
+      ]
+    },
+    "rating": 4.1,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_044",
+    "name": "Mark Perez",
+    "base_neighborhood": "Upper West Side",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "CPR",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "EVENING",
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "tuesday": [
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "MORNING",
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "thursday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "friday": [
+        "EVENING",
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "sunday": [
+        "MORNING",
+        "EVENING",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 3.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_045",
+    "name": "Shannon Jones",
+    "base_neighborhood": "Harlem",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "ALZHEIMERS_CARE",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Polish",
+      "Yiddish"
+    ],
+    "availability": {
+      "monday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "tuesday": [
+        "MORNING",
+        "OVERNIGHT",
+        "EVENING"
+      ],
+      "wednesday": [
+        "AFTERNOON"
+      ],
+      "friday": [
+        "MORNING"
+      ],
+      "saturday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "sunday": [
+        "AFTERNOON",
+        "EVENING",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 3.6,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_046",
+    "name": "Michael Lewis",
+    "base_neighborhood": "Lower East Side",
+    "transit_mode": "CAR",
+    "certifications": [
+      "ALZHEIMERS_CARE",
+      "PCA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "tuesday": [
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "EVENING"
+      ],
+      "thursday": [
+        "EVENING",
+        "MORNING",
+        "AFTERNOON"
+      ],
+      "saturday": [
+        "OVERNIGHT",
+        "EVENING",
+        "MORNING"
+      ],
+      "sunday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "monday": [
+        "MORNING"
+      ]
+    },
+    "rating": 4.0,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_047",
+    "name": "Timothy Duncan",
+    "base_neighborhood": "Upper East Side",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "DEMENTIA_SPECIALIST",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "tuesday": [
+        "MORNING",
+        "OVERNIGHT",
+        "AFTERNOON"
+      ],
+      "wednesday": [
+        "OVERNIGHT",
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "friday": [
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "EVENING",
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "MORNING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.2,
+    "gender": "MALE"
+  },
+  {
+    "id": "cg_048",
+    "name": "Richard Aguirre",
+    "base_neighborhood": "Chelsea",
+    "transit_mode": "WALKING",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "CPR",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING",
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "tuesday": [
+        "AFTERNOON",
+        "MORNING"
+      ],
+      "wednesday": [
+        "MORNING",
+        "EVENING"
+      ],
+      "thursday": [
+        "AFTERNOON"
+      ],
+      "sunday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "EVENING"
+      ]
+    },
+    "rating": 4.9,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_049",
+    "name": "Brent Jordan",
+    "base_neighborhood": "Upper West Side",
+    "transit_mode": "CAR",
+    "certifications": [
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English",
+      "Italian"
+    ],
+    "availability": {
+      "monday": [
+        "OVERNIGHT",
+        "AFTERNOON",
+        "EVENING",
+        "MORNING"
+      ],
+      "wednesday": [
+        "AFTERNOON",
+        "OVERNIGHT",
+        "MORNING"
+      ],
+      "thursday": [
+        "EVENING"
+      ],
+      "friday": [
+        "OVERNIGHT",
+        "MORNING",
+        "EVENING"
+      ],
+      "saturday": [
+        "EVENING",
+        "MORNING"
+      ],
+      "sunday": [
+        "MORNING",
+        "EVENING",
+        "AFTERNOON"
+      ]
+    },
+    "rating": 4.3,
+    "gender": "FEMALE"
+  },
+  {
+    "id": "cg_050",
+    "name": "John Daniel",
+    "base_neighborhood": "Upper East Side",
+    "transit_mode": "SUBWAY",
+    "certifications": [
+      "HOYER_LIFT_TRAINED",
+      "HHA_CERTIFIED"
+    ],
+    "languages": [
+      "English"
+    ],
+    "availability": {
+      "monday": [
+        "MORNING"
+      ],
+      "tuesday": [
+        "AFTERNOON",
+        "EVENING",
+        "OVERNIGHT"
+      ],
+      "wednesday": [
+        "AFTERNOON"
+      ],
+      "friday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ],
+      "saturday": [
+        "OVERNIGHT",
+        "MORNING",
+        "EVENING"
+      ],
+      "sunday": [
+        "AFTERNOON",
+        "OVERNIGHT"
+      ]
+    },
+    "rating": 4.5,
+    "gender": "MALE"
+  }
+]

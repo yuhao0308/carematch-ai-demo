@@ -1,0 +1,379 @@
+[
+  {
+    "id": "client_001",
+    "name": "Miriam Goldstein",
+    "neighborhood": "Upper East Side",
+    "required_care_level": "HHA",
+    "special_conditions": [
+      "DEMENTIA"
+    ],
+    "languages_spoken": [
+      "English",
+      "Yiddish"
+    ],
+    "historical_caregivers": [
+      "cg_002"
+    ],
+    "preferences": {
+      "gender_preference": "FEMALE"
+    }
+  },
+  {
+    "id": "client_002",
+    "name": "Arthur Pendelton",
+    "neighborhood": "Chelsea",
+    "required_care_level": "PCA",
+    "special_conditions": [
+      "MOBILITY_ISSUES"
+    ],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_003",
+    "name": "Maria Hernandez",
+    "neighborhood": "Washington Heights",
+    "required_care_level": "HHA",
+    "special_conditions": [
+      "OXYGEN_THERAPY"
+    ],
+    "languages_spoken": [
+      "Spanish",
+      "English"
+    ],
+    "historical_caregivers": [
+      "cg_005"
+    ],
+    "preferences": {
+      "gender_preference": "FEMALE"
+    }
+  },
+  {
+    "id": "client_004",
+    "name": "David Chen",
+    "neighborhood": "Lower East Side",
+    "required_care_level": "PCA",
+    "special_conditions": [
+      "MOBILITY_ISSUES"
+    ],
+    "languages_spoken": [
+      "Mandarin",
+      "English"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "MALE"
+    }
+  },
+  {
+    "id": "client_005",
+    "name": "Allison Hill",
+    "neighborhood": "Greenwich Village",
+    "required_care_level": "HHA",
+    "special_conditions": [
+      "DEMENTIA"
+    ],
+    "languages_spoken": [
+      "English",
+      "Italian"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_006",
+    "name": "Noah Rhodes",
+    "neighborhood": "Upper East Side",
+    "required_care_level": "HHA",
+    "special_conditions": [
+      "DEMENTIA",
+      "OXYGEN_THERAPY"
+    ],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_007",
+    "name": "Angie Henderson",
+    "neighborhood": "Chelsea",
+    "required_care_level": "COMPANION",
+    "special_conditions": [
+      "OXYGEN_THERAPY"
+    ],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "MALE"
+    }
+  },
+  {
+    "id": "client_008",
+    "name": "Daniel Wagner",
+    "neighborhood": "Harlem",
+    "required_care_level": "COMPANION",
+    "special_conditions": [
+      "DEMENTIA"
+    ],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "FEMALE"
+    }
+  },
+  {
+    "id": "client_009",
+    "name": "Cristian Santos",
+    "neighborhood": "Lower East Side",
+    "required_care_level": "PCA",
+    "special_conditions": [
+      "DEMENTIA",
+      "MOBILITY_ISSUES"
+    ],
+    "languages_spoken": [
+      "English",
+      "Russian"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_010",
+    "name": "Connie Lawrence",
+    "neighborhood": "Upper West Side",
+    "required_care_level": "PCA",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "MALE"
+    }
+  },
+  {
+    "id": "client_011",
+    "name": "Abigail Shaffer",
+    "neighborhood": "Washington Heights",
+    "required_care_level": "PCA",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English",
+      "Russian"
+    ],
+    "historical_caregivers": [
+      "cg_013"
+    ],
+    "preferences": {
+      "gender_preference": "MALE"
+    }
+  },
+  {
+    "id": "client_012",
+    "name": "Gina Moore",
+    "neighborhood": "Greenwich Village",
+    "required_care_level": "PCA",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_013",
+    "name": "Gabrielle Davis",
+    "neighborhood": "Washington Heights",
+    "required_care_level": "COMPANION",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [
+      "cg_017"
+    ],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_014",
+    "name": "Ryan Munoz",
+    "neighborhood": "Upper East Side",
+    "required_care_level": "COMPANION",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English",
+      "Yiddish"
+    ],
+    "historical_caregivers": [
+      "cg_031"
+    ],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_015",
+    "name": "Monica Herrera",
+    "neighborhood": "Lower East Side",
+    "required_care_level": "PCA",
+    "special_conditions": [
+      "OXYGEN_THERAPY"
+    ],
+    "languages_spoken": [
+      "English",
+      "Italian"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_016",
+    "name": "Jamie Arnold",
+    "neighborhood": "Washington Heights",
+    "required_care_level": "HHA",
+    "special_conditions": [
+      "OXYGEN_THERAPY"
+    ],
+    "languages_spoken": [
+      "English",
+      "Yiddish"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_017",
+    "name": "Lisa Hensley",
+    "neighborhood": "Harlem",
+    "required_care_level": "COMPANION",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English",
+      "Spanish"
+    ],
+    "historical_caregivers": [
+      "cg_034"
+    ],
+    "preferences": {
+      "gender_preference": "FEMALE"
+    }
+  },
+  {
+    "id": "client_018",
+    "name": "Michele Williams",
+    "neighborhood": "Upper East Side",
+    "required_care_level": "COMPANION",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English",
+      "Polish"
+    ],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "client_019",
+    "name": "Dylan Miller",
+    "neighborhood": "Upper East Side",
+    "required_care_level": "HHA",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English"
+    ],
+    "historical_caregivers": [
+      "cg_049"
+    ],
+    "preferences": {
+      "gender_preference": "FEMALE"
+    }
+  },
+  {
+    "id": "client_020",
+    "name": "Brian Ramirez",
+    "neighborhood": "Greenwich Village",
+    "required_care_level": "PCA",
+    "special_conditions": [],
+    "languages_spoken": [
+      "English",
+      "Italian"
+    ],
+    "historical_caregivers": [
+      "cg_029"
+    ],
+    "preferences": {
+      "gender_preference": "ANY"
+    }
+  },
+  {
+    "id": "B-001",
+    "name": "Sunrise Senior Community",
+    "neighborhood": "Upper West Side",
+    "required_care_level": "PCA",
+    "special_conditions": ["MOBILITY_ISSUES"],
+    "languages_spoken": ["English", "Spanish"],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    },
+    "client_type": "COMMUNITY",
+    "member_count": 38,
+    "member_ids": ["client_001", "client_004", "client_007", "client_010", "client_013"]
+  },
+  {
+    "id": "B-002",
+    "name": "Harlem Golden Years Club",
+    "neighborhood": "Harlem",
+    "required_care_level": "PCA",
+    "special_conditions": [],
+    "languages_spoken": ["English", "Spanish"],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    },
+    "client_type": "COMMUNITY",
+    "member_count": 22,
+    "member_ids": ["client_005", "client_008", "client_014"]
+  },
+  {
+    "id": "C-001",
+    "name": "NYC DFTA Homebound Program",
+    "neighborhood": "Harlem",
+    "required_care_level": "HHA",
+    "special_conditions": ["DEMENTIA", "MOBILITY_ISSUES"],
+    "languages_spoken": ["English", "Spanish", "Mandarin"],
+    "historical_caregivers": [],
+    "preferences": {
+      "gender_preference": "ANY"
+    },
+    "client_type": "GOVERNMENT_PROGRAM",
+    "member_count": 120,
+    "member_ids": ["client_001", "client_003", "client_006", "client_009", "client_012", "client_015", "client_018"]
+  }
+]
